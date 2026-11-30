@@ -1,0 +1,45 @@
+:root {
+  --background: #dcceb7; /*background color*/
+  --essential: #908972; /*card 1*/
+  --signature: #c29874; /*card 2*/
+  --prestige: #735e40; /*card 3*/
+  --accent: #b3b29e; /* btn*/
+}
+
+* {
+  color: whitesmoke;
+}
+
+body {
+  background: radial-gradient(circle, #78664c, #564739, #80754f);
+}
+
+/* Heading */
+.header {
+  margin-top: 150px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.header p {
+  margin-bottom: 30px;
+  margin-top: 0;
+  color: var(--accent);
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 5px;
+}
+
+/* Starter */
+.essential {
+  width: 400px;
+  padding: 20px;
+  border: 2px solid var(--essential);
+  box-sizing: border-box;
+  font-size: 28px;
+}
