@@ -52,7 +52,11 @@ Operator Example Result
 ||= x = false; x ||= 10 x = 10 ##Assigns y to x only if x is falsy
 ??= x = null; x ??= 10 x = 10 ##Assigns y to x only if x is null or undefined
 
-## The Spread (...) Operator
+## The Spread (...) Operator: Those three dots ... are called the Spread Operator in JavaScript. 👩🏽‍💻
+
+Think of them as an instruction that says:
+
+"Take everything inside this array and spread it out individually."
 
 # The ... operator splits iterables into individual elements.
 

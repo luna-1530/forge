@@ -35,6 +35,28 @@ let max = Math.max(...text);
 console.log(`Minimum is: ${min} 
 Maximum is: ${max}`);
 
+// Important: Spread has other uses too!
+// 1. Copying an array
+let first = [1, 2, 3];
+let second = [...first];
+console.log(second); //don't really understand what's happening hereeeeeee
+
+// 2. Combining arrays
+let h = [1, 2];
+let y = [3, 4];
+
+let combined = [...h, ...y];
+console.log(combined); //here too
+
+// 3. Passing array values into a function
+function add(a, b, c) {
+    return a + b + c;
+}
+
+let numbers = [2, 3, 4];
+
+console.log(add(...numbers)); 
+
 //Logic operator
 /*And*/
 let age = 19;
