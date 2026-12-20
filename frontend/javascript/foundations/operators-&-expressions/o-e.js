@@ -37,8 +37,8 @@ Maximum is: ${max}`);
 
 // Important: Spread has other uses too!
 // 1. Copying an array
-let first = [1, 2, 3];
-let second = [...first];
+let first = [1, 2, 3, 4, 5, 6];
+let second = [first];
 console.log(second); //don't really understand what's happening hereeeeeee
 
 // 2. Combining arrays
