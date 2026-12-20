@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Diceverse | Roll the Dice</title>
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="ludo.css" />
+
+    <!-- JS LINK -->
+    <script src="ludo.js" defer></script>
+
+    <!-- GOOGLE LINK -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- GOOGLE ICON LINK -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="game-container">
+      <!-- HEADER -->
+      <header class="header">
+        <div class="logo">
+          <span class="logo-icon">
+            <i class="fa-solid fa-dice"></i>
+          </span>
+
+          <h1>DICE<span>VERSE</span></h1>
+        </div>
+
+        <div class="game-status">
+          <span class="status-dot"></span>
+          READY TO PLAY
+        </div>
+      </header>
+
+      <!-- GAME INTRO -->
+      <section class="intro">
+        <p class="eyebrow">✦ YOUR LUCK STARTS HERE ✦</p>
+
+        <h2>Test Your <span>Luck.</span></h2>
+
+        <p class="intro-text">
+          Every roll is a new possibility. Are you feeling lucky today?
+        </p>
+      </section>
+
+      <!-- MAIN GAME CARD -->
+      <section class="game-card">
+        <div class="card-top">
+          <span class="card-label">YOUR DICE</span>
+
+          <span class="round-number"> ROUND <span id="round">01</span> </span>
+        </div>
+
+        <!-- DICE DISPLAY -->
+        <div class="dice-area">
+          <div class="dice-scene">
+            <div class="dice" id="dice">
+              <!-- FRONT: 1 -->
+              <div class="face front">
+                <span class="pip center"></span>
+              </div>
+
+              <!-- BACK: 6 -->
+              <div class="face back">
+                <span class="pip top-left"></span>
+                <span class="pip middle-left"></span>
+                <span class="pip bottom-left"></span>
+                <span class="pip top-right"></span>
+                <span class="pip middle-right"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+
+              <!-- RIGHT: 2 -->
+              <div class="face right">
+                <span class="pip top-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+
+              <!-- LEFT: 5 -->
+              <div class="face left">
+                <span class="pip top-left"></span>
+                <span class="pip top-right"></span>
+                <span class="pip center"></span>
+                <span class="pip bottom-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+
+              <!-- TOP: 3 -->
+              <div class="face top">
+                <span class="pip top-left"></span>
+                <span class="pip center"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+
+              <!-- BOTTOM: 4 -->
+              <div class="face bottom">
+                <span class="pip top-left"></span>
+                <span class="pip top-right"></span>
+                <span class="pip bottom-left"></span>
+                <span class="pip bottom-right"></span>
+              </div>
+            </div>
+          </div>
+
+          <p class="dice-caption">YOUR NEXT NUMBER AWAITS...</p>
+        </div>
+
+        <!-- RESULT -->
+        <div class="result-section">
+          <p class="result-label">LAST ROLL</p>
+
+          <h3 id="result">—</h3>
+
+          <p class="result-message" id="message">Tap the button to begin!</p>
+        </div>
+
+        <!-- ROLL BUTTON -->
+        <button class="roll-button" id="rollBtn">
+          <i class="fa-solid fa-dice"></i>
+
+          ROLL THE DICE
+
+          <i class="fa-solid fa-arrow-right button-arrow"></i>
+        </button>
+
+        <p class="game-hint">✨ Let fate decide your next move.</p>
+      </section>
+
+      <!-- STATISTICS -->
+      <section class="stats-container">
+        <div class="stat-card">
+          <span class="stat-icon">
+            <i class="fa-solid fa-bullseye"></i>
+          </span>
+
+          <div>
+            <p>TOTAL ROLLS</p>
+            <h3 id="totalRolls">0</h3>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">
+            <i class="fa-solid fa-trophy"></i>
+          </span>
+
+          <div>
+            <p>HIGHEST ROLL</p>
+            <h3 id="highestRoll">0</h3>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">
+            <i class="fa-solid fa-chart-line"></i>
+          </span>
+
+          <div>
+            <p>AVERAGE</p>
+            <h3 id="averageRoll">0</h3>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROLL HISTORY -->
+      <section class="history-section">
+        <div class="history-header">
+          <div>
+            <h3>Roll History</h3>
+            <p>Your previous lucky numbers</p>
+          </div>
+
+          <button class="clear-button" id="clearHistory">Clear History</button>
+        </div>
+
+        <div class="history-list" id="historyList">
+          <p class="empty-history">Your rolls will appear here...</p>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <p>MADE WITH 💜 & A LITTLE BIT OF LUCK.</p>
+
+        <span>DICEVERSE © 2026</span>
+      </footer>
+    </main>
+  </body>
+</html>
